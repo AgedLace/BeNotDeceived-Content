@@ -1,16 +1,19 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Quartz-Test
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: null
   locale: en-US
   baseUrl: BeNotDeceived/Quartz-Test
   ignorePatterns:
     - private
-    - templates
+    - _Templates
+    - _Exports
+    - _Inbox
+    - .trash
     - .obsidian
   theme:
     fontOrigin: googleFonts
@@ -226,7 +229,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
+        GitHub: https://github.com/AgedLace/Quartz-Test
         Discord Community: https://discord.gg/cRFFHYye7t
     layout:
       position: footer
