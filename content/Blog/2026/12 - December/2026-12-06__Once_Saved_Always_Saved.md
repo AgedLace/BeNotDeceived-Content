@@ -26,6 +26,7 @@ This directly opposes those who teach that once we are saved, we are always save
 >[!Bible] [1 Corinthians 10:12 BSB](https://www.bible.com/bible/3034/1CO.10.12)
 >So the one who thinks he is standing firm should be careful not to fall\.
 
+- [[G2476-histémi]] - standing firm
 - [[G4098-piptó]] - to fall
 
 Paul never would have needed to give this warning if it were not possible for a believer to fall.
