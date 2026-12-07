@@ -1,7 +1,6 @@
 ---
 tags:
   - BSB/NT/Matthew_24v11
-  - Topics/Deception/False_Prophets
   - Topics/False_Prophets
 ---
 ## **False Prophets Arise And Deceive Many**

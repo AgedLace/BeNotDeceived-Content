@@ -12,10 +12,11 @@ configuration:
 #    - private
     - _Templates
     - _Exports
-    - _Inbox
+    - _Inbox/*
     - _Notes
     - .trash
     - .obsidian
+    - AGENTS.md
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -177,6 +178,8 @@ plugins:
         grow: true
   - source: "@quartz-community/backlinks"
     enabled: true
+    options:
+      hideWhenEmpty: true
     layout:
       position: right
       priority: 50
@@ -231,7 +234,7 @@ plugins:
     options:
       links:
 #       GitHub: https://github.com/AgedLace/Quartz-Test
-#       Quartz Discord Community: https://discord.gg/cRFFHYye7t
+        Quartz Discord Community: https://discord.gg/cRFFHYye7t
     layout:
       position: footer
       priority: 50
@@ -246,7 +249,7 @@ plugins:
       priority: 25
       display: mobile-only
   - source: "@quartz-community/bases-page"
-    enabled: false
+    enabled: true
     options: {}
     order: 50
   - source: "@quartz-community/note-properties"
