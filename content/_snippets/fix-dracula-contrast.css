@@ -1,0 +1,184 @@
+/* Dracula Plus - De-orange + High Contrast Override
+ * Replaces orange/red accents with cyan, green, purple for better accessibility
+ * Maintains WCAG AA/AAA contrast ratios on dark backgrounds
+ */
+
+/* ========================================
+   ROOT VARIABLE OVERRIDES (both themes)
+   ======================================== */
+:root,
+.theme-dark,
+.theme-light {
+  /* ---- ACCENT COLORS - Replace oranges ---- */
+  --text-accent: #8be9fd;          /* Was: #ffb86c (orange) → Cyan */
+  --text-accent-hover: #50fa7b;    /* Was: #8be9fd (cyan) → Bright Green */
+  --text-faint: #bd93f9;           /* Was: #bd93f9 (purple) → Keep purple */
+  --text-error: #ff79c6;           /* Was: #ff79c6 (pink) → Keep pink */
+  --text-error-hover: #ff79c6;     /* Keep */
+
+  /* ---- INTERACTIVE STATES - Replace red-orange hover ---- */
+  --interactive-hover: #bd93f9;    /* Was: #ff5555 (red) → Purple */
+  --interactive-accent: #8be9fd;   /* Was: #ff5555 (red) → Cyan */
+  --interactive-accent-hover: #50fa7b; /* New: Green hover */
+
+  /* ---- BORDERS & DIVIDERS ---- */
+  --blockquote-border: #8be9fd;    /* Was: #ffb86c (orange) → Cyan */
+  --hr-color: #6272a4;             /* Was: white → Muted purple (less harsh) */
+  --divider-color: #44475a;        /* Was: #2b2727 → Dracula comment color */
+
+  /* ---- CURSOR & SELECTION ---- */
+  --vim-cursor: #8be9fd;           /* Was: #ff5555 (red) → Cyan */
+  --text-selection: #6272a4;       /* Keep (Dracula comment - good contrast) */
+  --text-highlight-bg: #ff79c6ce;  /* Was: #ff5555ce (red) → Pink with transparency */
+
+  /* ---- CODE & INLINE ---- */
+  --inline-code: #f1fa8c;          /* Was: #e9e90c (yellow) → Dracula yellow (better contrast) */
+  --code-block: #8be9fd;           /* Was: #8be9fd (cyan) → Keep */
+  --pre-code: #1d1c39;             /* Keep */
+  --code-background: #1d1c39;      /* Keep */
+
+  /* ---- CHECKBOX COLORS (alternative checkboxes) ---- */
+  --color-orange: #8be9fd;         /* Was: orange → Cyan for "!" checkbox */
+  --color-yellow: #f1fa8c;         /* Was: #e9e90c → Dracula yellow */
+  --color-red: #ff5555;            /* Keep red for errors (semantic) */
+  --color-green: #50fa7b;          /* Keep */
+  --color-blue: #8be9fd;           /* Was: blue → Cyan */
+  --color-purple: #bd93f9;         /* Keep */
+  --color-pink: #ff79c6;           /* Keep */
+  --color-cyan: #8be9fd;           /* Was: #00ffff → Match theme cyan */
+
+  /* ---- HEADINGS - Keep distinct hierarchy, no oranges ---- */
+  --text-title-h1: #ff79c6;        /* Pink/Magenta - highest level */
+  --text-title-h2: #bd93f9;        /* Purple */
+  --text-title-h3: #ff79c6;        /* Was: #ff5555 (red) → Magenta (readable) */
+  --text-title-h4: #8be9fd;        /* Was: #ffb86c (orange) → Cyan */
+  --text-title-h5: #50fa7b;        /* Green */
+  --text-title-h6: #bd93f9;        /* Was: #8be9fd (cyan) → Purple (distinct from h4) */
+
+  /* ---- FOCUS & FORM STATES ---- */
+  --background-modifier-border-focus: #8be9fd;  /* Was: secondary → Cyan */
+  --background-modifier-success: #50fa7b;       /* Keep */
+  --background-modifier-error: #3d0000;         /* Keep */
+  --background-modifier-error-hover: #470000;   /* Keep */
+
+  /* ---- QUARTZ VARIABLES (synced from above) ---- */
+  --secondary: #8be9fd;            /* Quartz secondary → Cyan */
+  --tertiary: #50fa7b;             /* Quartz tertiary → Green */
+  --link-color: #8be9fd;           /* Link color → Cyan */
+  --link-color-hover: #50fa7b;     /* Link hover → Green */
+  --nav-item-color-active: #8be9fd; /* Active nav → Cyan */
+  --tag-color: #8be9fd;            /* Tag color → Cyan */
+  --icon-color-active: #8be9fd;    /* Active icon → Cyan */
+  --accent-h: 180;                 /* Hue for cyan */
+  --accent-s: 100%;
+  --accent-l: 70%;
+}
+
+/* ========================================
+   DARK MODE SPECIFIC (already dark default)
+   ======================================== */
+.theme-dark {
+  /* Already using dark palette - variables above apply */
+  --background-primary: #020517;
+  --background-primary-alt: #44475a;
+  --background-secondary: #020517;
+  --background-secondary-alt: #282a36;
+  --background-accent: #f8f8f2;
+  --text-normal: #f8f8f2;
+  --text-muted: #f8f8f2;
+}
+
+/* ========================================
+   LIGHT MODE OVERRIDES (if ever used)
+   ======================================== */
+.theme-light {
+  --text-accent: #007acc;          /* Darker cyan for light bg */
+  --text-accent-hover: #009933;    /* Darker green for light bg */
+  --interactive-hover: #6a1b9a;    /* Darker purple for light bg */
+  --interactive-accent: #007acc;   /* Darker cyan for light bg */
+  --blockquote-border: #007acc;
+  --vim-cursor: #007acc;
+  --link-color: #007acc;
+  --link-color-hover: #009933;
+  --secondary: #007acc;
+  --tertiary: #009933;
+}
+
+/* ========================================
+   COMPONENT-SPECIFIC FIXES
+   ======================================== */
+
+/* Headings - ensure hierarchy is clear */
+.cm-header-1, .markdown-preview-view h1 { color: var(--text-title-h1) !important; }
+.cm-header-2, .markdown-preview-view h2 { color: var(--text-title-h2) !important; }
+.cm-header-3, .markdown-preview-view h3 { color: var(--text-title-h3) !important; }
+.cm-header-4, .markdown-preview-view h4 { color: var(--text-title-h4) !important; }
+.cm-header-5, .markdown-preview-view h5 { color: var(--text-title-h5) !important; }
+.cm-header-6, .markdown-preview-view h6 { color: var(--text-title-h6) !important; }
+
+/* Links - cyan with green hover */
+a, .internal-link, .cm-hmd-internal-link, .cm-link, .cm-url {
+  color: var(--text-accent) !important;
+}
+a:hover, .internal-link:hover, .cm-hmd-internal-link:hover {
+  color: var(--text-accent-hover) !important;
+}
+
+/* Tags - cyan */
+.cm-hashtag, a.tag { color: var(--text-accent-hover) !important; }
+
+/* Bold/Emphasis - use theme colors */
+strong, .cm-strong { color: var(--text-title-h5) !important; } /* Green */
+em, .cm-em { color: var(--text-accent) !important; } /* Cyan */
+
+/* Blockquote - cyan border */
+.markdown-preview-view blockquote {
+  border-left-color: var(--blockquote-border) !important;
+}
+
+/* Code blocks */
+.markdown-preview-view pre { background-color: var(--pre-code) !important; }
+.markdown-preview-view code { color: var(--code-block) !important; }
+.cm-s-obsidian span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-indented-code) {
+  color: var(--inline-code) !important;
+  background-color: var(--pre-code) !important;
+}
+
+/* Horizontal rule */
+.markdown-preview-view hr { background-color: var(--hr-color) !important; }
+
+/* Tables */
+thead { border-bottom-color: var(--background-dracula-border) !important; }
+.markdown-preview-view th { background-color: var(--background-secondary) !important; }
+
+/* Focus states */
+:focus-visible {
+  outline-color: var(--interactive-accent) !important;
+  outline-width: 2px;
+  outline-offset: 2px;
+}
+
+/* Search highlights */
+.search .search-layout .highlight,
+.search .search-preview>.preview-container .highlight {
+  background: color-mix(in srgb, var(--tertiary) 60%, transparent) !important;
+}
+
+/* Graph view */
+.graph-view.color-line { color: var(--interactive-accent) !important; }
+.graph-view.color-fill-highlight,
+.graph-view.color-line-highlight,
+.graph-view.color-circle { color: var(--interactive-hover) !important; }
+
+/* Popover */
+.popover { border-color: var(--divider-color) !important; }
+
+/* Scrollbar (Webkit) */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--background-primary); }
+::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--interactive-accent); }
+
+/* Selection */
+::selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }
+::-moz-selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }

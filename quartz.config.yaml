@@ -116,6 +116,8 @@ plugins:
     options:
       theme: Dracula Plus
       mode: both
+      snippets:
+        - ./content/_snippets/fix-dracula-contrast.css
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -234,7 +236,8 @@ plugins:
     options:
       links:
 #       GitHub: https://github.com/AgedLace/Quartz-Test
-        Quartz Discord Community: https://discord.gg/cRFFHYye7t
+        Discord Community: https://discord.gg/cRFFHYye7t
+      message: 'Licensed under <a href="/license">CC BY 4.0</a> | <a href="https://discord.gg/cRFFHYye7t">Quartz Discord Community</a>'
     layout:
       position: footer
       priority: 50

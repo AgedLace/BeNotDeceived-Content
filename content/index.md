@@ -2,7 +2,7 @@
 title: Welcome to Be Not Deceived
 description: To Help Believers Obey Jesus' Command To "See To It That No One Deceives You ..." Matthew 24:4-5, Luke 21:8, and Mark 13:5-6.
 tags:
-  - Weclome
+  - Welcome
   - Home
 ---
 ### Primary Purpose
