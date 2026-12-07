@@ -1,20 +1,20 @@
 
 ## Description
 
-This vault is where I would like to keep track of personal projects
+This vault is where I would like to do my personal Blogging and Bible Studies.
 
 ## Where Things Live
 
-Daily Notes -> `_Journal/YYYY/MM - Month Name` (Obsidian Daily Notes plugin)
-Inbox -> `Inbox/`
-Projects -> `Projects/`
+Blog -> `Blog/YYYY/MM - Month Name` (Obsidian Daily Notes plugin)
+Inbox -> `_Inbox/` - These are files I need to work on
+Bible Study Notebook -> `Bible_Study_Notebook/` - All study related notes are in here
 
 ##  Habits
 
 - File Name -> `File_Name.md`
 - Dates -> `YYYY-MM-DD`
 - Tags -> `#Root/Subject/Subset` (Tag Wrangler enforces tag hygiene)
-  Examples: `#Tech/Web/React`, `#Crafts/Woodworking/Joinery`
+  Examples: `#BSB/NT/Matthew_24`
 
 ## Configuration
 
@@ -26,10 +26,9 @@ Templates live in `_Templates/`. Use Obsidian's core **Template** plugin to appl
 
 Key plugins that affect how notes are written:
 
-| Plugin | Purpose |
-|--------|---------|
-| Dataview | Dynamic queries and data views in notes |
-| Tag Wrangler | Tag hygiene — merges and cleans up tags |
+| Plugin            | Purpose                                                 |
+| ----------------- | ------------------------------------------------------- |
+| Tag Wrangler      | Tag hygiene — merges and cleans up tags                 |
 | Properties (core) | YAML frontmatter support — use for metadata when needed |
 
 ### Appearance
@@ -40,17 +39,6 @@ A `hebrew-greek-font.css` snippet is installed for Hebrew/Greek typography.
 
 Use Obsidian wikilinks (`[[Note Name]]`) to link between notes.
 
-## Rules
-
-### You Can Edit
-
-- `_Journal/`
-- `Inbox`
-
-### Never Touch
-
-- `Projects/`
-
 ## Quick Start
 
 This is an Obsidian vault. Open the vault folder in Obsidian to use it.
@@ -59,19 +47,13 @@ This is an Obsidian vault. Open the vault folder in Obsidian to use it.
 
 | Directory               | Purpose                                                   |
 | ----------------------- | --------------------------------------------------------- |
-| `_Journal/`             | Daily notes (editable)                                    |
-| `Inbox/`                | Inbox notes (editable)                                    |
-| `Projects/`             | Project tracking (read-only)                              |
-| `Projects/Crafts/`      | Craft-related projects (empty placeholder)                |
-| `Projects/Programming/` | Programming projects (empty placeholder)                  |
-| `Projects/Recipes/`     | Recipe projects (empty placeholder)                       |
-| `Projects/Tech/`        | Tech projects (empty placeholder)                         |
+| `Blog/`                 | Blog posts (editable)                                     |
+| `_Inbox/`               | Inbox notes (editable)                                    |
+| `Bible_Study_Notebook/` | Bible Study posts (editable)                              |
 | `.obsidian/`            | Obsidian app config (plugins, snippets, themes)           |
 | `.trash/`               | Deleted notes (Obsidian trash folder)                     |
-| `Daily/`                | Legacy folder — unused; daily notes now go to `_Journal/` |
 
 ### Workflow
 
-1. Create new notes in `Inbox/` first, then file them appropriately
-2. Use `_Journal/` for dated journal entries
-3. Do not modify anything under `Projects/`
+1. Create new notes in `_Inbox/` first, then file them appropriately
+2. Use `Blog/` for dated blog entries
