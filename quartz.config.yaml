@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: null
   locale: en-US
-  baseUrl: BeNotDeceived/Quartz-Test
+  baseUrl: "test.benotdeceived.org"
   ignorePatterns:
 #    - private
     - _Templates
@@ -117,9 +117,9 @@ plugins:
       theme: Dracula Plus
       mode: both
       snippets:
-        - ./content/_snippets/fix-dracula-contrast.css
+        - ./content/_Notes/_snippets/fix-dracula-contrast.css
   - source: "@quartz-community/explicit-publish"
-    enabled: false
+    enabled: true
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}
