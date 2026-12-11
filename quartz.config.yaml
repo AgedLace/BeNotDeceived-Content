@@ -5,15 +5,13 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: null
+    provider: plausible
+    plausibleDataDomain: benotdeceived.org
   locale: en-US
-  baseUrl: "test.benotdeceived.org"
+  baseUrl: "benotdeceived.org"
   ignorePatterns:
-#    - private
     - _Templates
     - _Exports
-    - _Inbox/*
-    - _Notes
     - .trash
     - .obsidian
     - AGENTS.md
@@ -235,7 +233,6 @@ plugins:
     enabled: true
     options:
       links:
-#       GitHub: https://github.com/AgedLace/Quartz-Test
         Discord Community: https://discord.gg/cRFFHYye7t
       message: 'Licensed under <a href="/license">CC BY 4.0</a> | <a href="https://discord.gg/cRFFHYye7t">Quartz Discord Community</a>'
     layout:
