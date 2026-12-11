@@ -4,6 +4,7 @@ description: To Help Believers Obey Jesus' Command To "See To It That No One Dec
 tags:
   - Welcome
   - Home
+publish: true
 ---
 ### Primary Purpose
 
