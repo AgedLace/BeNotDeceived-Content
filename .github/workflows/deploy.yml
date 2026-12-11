@@ -82,7 +82,6 @@ jobs:
           external_repository: AgedLace/AgedLace.github.io
           publish_branch: main
           publish_dir: ./public
-          force: true
           user_name: 'github-actions[bot]'
           user_email: 'github-actions[bot]@users.noreply.github.com'
           commit_message: 'Deploy Quartz site (${{ github.sha }})'
