@@ -8,9 +8,9 @@ tags:
   - Greek/G4098-piptó
 publish: true
 ---
-## **Scriptures Which Refute 'Once Saved Always Saved'**
+## Scriptures Which Refute 'Once Saved Always Saved'
 
-### **Teachings of Jesus**
+### Teachings of Jesus
 
 - **Only Those Who Persevere To The End Will Be Saved**
 [[Matthew 24:13|]]
@@ -22,12 +22,13 @@ publish: true
 
 This directly opposes those who teach that once we are saved, we are always saved. Jesus said **only** those who endure to the end shall be saved.
 
-### **Teachings of Paul**
+### Teachings of Paul
 
 - **Be Careful Not To Fall**
+
 [[1 Corinthians 10:12|]]
 >[!Bible] [1 Corinthians 10:12 BSB](https://www.bible.com/bible/3034/1CO.10.12)
->So the one who thinks he is standing firm should be careful not to fall\.
+>So the one who thinks he is standing firm should be careful not to fall.
 
 - [[G2476-histémi]] - standing firm
 - [[G4098-piptó]] - to fall
@@ -35,6 +36,7 @@ This directly opposes those who teach that once we are saved, we are always save
 Paul never would have needed to give this warning if it were not possible for a believer to fall.
 
 - **The Rebellion aka The Falling Away**
+
 [[2 Thessalonians 2:3|]]
 >[!Bible] [2 Thessalonians 2:3 BSB](https://www.bible.com/bible/3034/2TH.2.3)
 >Let no one deceive you in any way, for it will not come until the rebellion occurs and the man of lawlessness — the son of destruction — is revealed\.

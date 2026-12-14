@@ -1,7 +1,6 @@
 ---
 title: Content Review Checklist
 tags:
-  - Process/Review
 publish: false
 ---
 
