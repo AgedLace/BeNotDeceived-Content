@@ -2,6 +2,7 @@
 title: G5278-hupomenó
 tags:
   - Greek/G5278-hupomenó
+publish: true
 ---
 ## Lexical Summary
 

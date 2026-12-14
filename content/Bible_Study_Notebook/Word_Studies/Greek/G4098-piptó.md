@@ -2,6 +2,7 @@
 title: G4098-piptó
 tags:
   - Greek/G4098-piptó
+publish: true
 ---
 ## Lexical Summary
 

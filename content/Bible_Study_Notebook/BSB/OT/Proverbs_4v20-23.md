@@ -1,8 +1,12 @@
 ---
+title: Proverbs 4:20-23
 tags:
   - Divine-Healing/Proverbs_4v20-23/Gods-Medicine-Bottle
   - BSB/OT/Proverbs_4v20-23
+  - Todo/Word_Studies
+publish: true
 ---
+[[Proverbs 4:20-23|]]
 >[!Bible] [Proverbs 4:20-23 BSB](https://www.bible.com/bible/3034/PRO.4.20-23)
 >My son, pay attention to my words;
 >incline your ear to my sayings\.
@@ -12,9 +16,3 @@ tags:
 >and health to the whole body\.
 >Guard your heart with all diligence,
 >for from it flow springs of life\.
-
-#ToDo - Word Studies
-- pay attention
-- incline
-- health
-- guard

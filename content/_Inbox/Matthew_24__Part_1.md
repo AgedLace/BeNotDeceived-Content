@@ -1,4 +1,5 @@
 ---
+title: Matthew 24 - Part 1
 tags:
   - BSB/NT/Matthew_24
   - Prophecy/Matthew_24/Part_1/End_of_the_Age

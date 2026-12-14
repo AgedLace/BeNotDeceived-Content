@@ -1,4 +1,5 @@
 ---
+title: Matthew 24 - Part 3
 tags:
   - Prophecy/Matthew_24/Part_3/When_Will_It_Happen
   - BSB/NT/Matthew_24

@@ -2,6 +2,7 @@
 title: G2476-histémi
 tags:
   - Greek/G2476-histémi
+publish: true
 ---
 ## Lexical Summary
 

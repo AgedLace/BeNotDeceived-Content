@@ -179,6 +179,24 @@ thead { border-bottom-color: var(--background-dracula-border) !important; }
 ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--interactive-accent); }
 
+/* ========================================
+   HIDE INVISIBLE BACKLINKS (Quartz fix)
+   ======================================== */
+/* Pattern 1: Link directly in <li> followed by Bible callout (blog posts) */
+.el-ul li > a.internal-link:has(+ .callout.bible) {
+  display: none !important;
+}
+
+/* Pattern 2: Standalone link paragraph (.el-p) followed by a list (.el-ul) */
+.el-p > p > a.internal-link:has(+ .el-ul) {
+  display: none !important;
+}
+
+/* Pattern 3: Link in <li> followed by list with visible link (Bible study notebook) */
+.el-ul li > a.internal-link:has(+ ul) {
+  display: none !important;
+}
+
 /* Selection */
 ::selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }
 ::-moz-selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }

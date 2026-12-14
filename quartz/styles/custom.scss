@@ -1,6 +1,315 @@
 @use "./variables.scss" as *;
 
+// ========================================
+// DRACULA PLUS THEME OVERRIDES
+// Replaces orange/red accents with cyan, green, purple for better accessibility
+// Maintains WCAG AA/AAA contrast ratios on dark backgrounds
+// ========================================
+:root,
+.theme-dark,
+.theme-light {
+  /* ---- ACCENT COLORS - Replace oranges ---- */
+  --text-accent: #8be9fd;          /* Was: #ffb86c (orange) → Cyan */
+  --text-accent-hover: #50fa7b;    /* Was: #8be9fd (cyan) → Bright Green */
+  --text-faint: #bd93f9;           /* Was: #bd93f9 (purple) → Keep purple */
+  --text-error: #ff79c6;           /* Was: #ff79c6 (pink) → Keep pink */
+  --text-error-hover: #ff79c6;
+
+  /* ---- INTERACTIVE STATES - Replace red-orange hover ---- */
+  --interactive-hover: #bd93f9;    /* Was: #ff5555 (red) → Purple */
+  --interactive-accent: #8be9fd;   /* Was: #ff5555 (red) → Cyan */
+  --interactive-accent-hover: #50fa7b; /* Green hover */
+
+  /* ---- BORDERS & DIVIDERS ---- */
+  --blockquote-border: #8be9fd;    /* Was: #ffb86c (orange) → Cyan */
+  --hr-color: #6272a4;             /* Was: white → Muted purple */
+  --divider-color: #44475a;        /* Dracula comment color */
+
+  /* ---- CURSOR & SELECTION ---- */
+  --vim-cursor: #8be9fd;           /* Was: #ff5555 (red) → Cyan */
+  --text-selection: #6272a4;       /* Dracula comment */
+  --text-highlight-bg: #ff79c6ce;  /* Was: #ff5555ce (red) → Pink with transparency */
+
+  /* ---- CODE & INLINE ---- */
+  --inline-code: #f1fa8c;          /* Was: #e9e90c (yellow) → Dracula yellow */
+  --code-block: #8be9fd;           /* Cyan */
+  --pre-code: #1d1c39;
+  --code-background: #1d1c39;
+
+  /* ---- CHECKBOX COLORS ---- */
+  --color-orange: #8be9fd;         /* Was: orange → Cyan */
+  --color-yellow: #f1fa8c;         /* Dracula yellow */
+  --color-red: #ff5555;
+  --color-green: #50fa7b;
+  --color-blue: #8be9fd;           /* Was: blue → Cyan */
+  --color-purple: #bd93f9;
+  --color-pink: #ff79c6;
+  --color-cyan: #8be9fd;
+
+  /* ---- HEADINGS - no oranges ---- */
+  --text-title-h1: #ff79c6;        /* Pink/Magenta */
+  --text-title-h2: #bd93f9;        /* Purple */
+  --text-title-h3: #ff79c6;        /* Was: #ff5555 (red) → Magenta */
+  --text-title-h4: #8be9fd;        /* Was: #ffb86c (orange) → Cyan */
+  --text-title-h5: #50fa7b;        /* Green */
+  --text-title-h6: #bd93f9;        /* Was: #8be9fd (cyan) → Purple */
+
+  /* ---- FOCUS & FORM STATES ---- */
+  --background-modifier-border-focus: #8be9fd;  /* Was: secondary → Cyan */
+  --background-modifier-success: #50fa7b;
+  --background-modifier-error: #3d0000;
+  --background-modifier-error-hover: #470000;
+
+  /* ---- QUARTZ VARIABLES (synced) ---- */
+  --secondary: #8be9fd;            /* Quartz secondary → Cyan */
+  --tertiary: #50fa7b;             /* Quartz tertiary → Green */
+  --link-color: #8be9fd;           /* Link color → Cyan */
+  --link-color-hover: #50fa7b;     /* Link hover → Green */
+  --nav-item-color: #f8f8f2;       /* File Explorer text - light Dracula fg */
+  --nav-item-color-hover: #8be9fd; /* File Explorer hover - cyan */
+  --nav-item-color-active: #8be9fd;
+  --tag-color: #8be9fd;
+  --icon-color-active: #8be9fd;
+  --accent-h: 180;                 /* Hue for cyan */
+  --accent-s: 100%;
+  --accent-l: 70%;
+}
+
+// Dark mode specific
+.theme-dark {
+  --background-primary: #020517;
+  --background-primary-alt: #44475a;
+  --background-secondary: #020517;
+  --background-secondary-alt: #282a36;
+  --background-accent: #f8f8f2;
+  --text-normal: #f8f8f2;
+  --text-muted: #f8f8f2;
+  --nav-item-color: #f8f8f2;
+  --nav-item-color-hover: #8be9fd;
+  --nav-item-color-active: #8be9fd;
+}
+
+// Light mode overrides
+.theme-light {
+  --text-accent: #007acc;
+  --text-accent-hover: #009933;
+  --interactive-hover: #6a1b9a;
+  --interactive-accent: #007acc;
+  --blockquote-border: #007acc;
+  --vim-cursor: #007acc;
+  --link-color: #007acc;
+  --link-color-hover: #009933;
+  --secondary: #007acc;
+  --tertiary: #009933;
+  --nav-item-color: #2b2b2b;
+  --nav-item-color-hover: #007acc;
+  --nav-item-color-active: #007acc;
+}
+
+/* ========================================
+   COMPONENT-SPECIFIC FIXES
+   ======================================== */
+
+// Headings - ensure hierarchy is clear
+.cm-header-1, .markdown-preview-view h1 { color: var(--text-title-h1) !important; }
+.cm-header-2, .markdown-preview-view h2 { color: var(--text-title-h2) !important; }
+.cm-header-3, .markdown-preview-view h3 { color: var(--text-title-h3) !important; }
+.cm-header-4, .markdown-preview-view h4 { color: var(--text-title-h4) !important; }
+.cm-header-5, .markdown-preview-view h5 { color: var(--text-title-h5) !important; }
+.cm-header-6, .markdown-preview-view h6 { color: var(--text-title-h6) !important; }
+
+// Links - cyan with green hover
+a, .internal-link, .cm-hmd-internal-link, .cm-link, .cm-url {
+  color: var(--text-accent) !important;
+}
+a:hover, .internal-link:hover, .cm-hmd-internal-link:hover {
+  color: var(--text-accent-hover) !important;
+}
+
+// Tags - cyan
+.cm-hashtag, a.tag { color: var(--text-accent-hover) !important; }
+
+// Bold/Emphasis - use theme colors
+strong, .cm-strong { color: var(--text-title-h5) !important; } /* Green */
+em, .cm-em { color: var(--text-accent) !important; } /* Cyan */
+
+// Blockquote - cyan border
+.markdown-preview-view blockquote {
+  border-left-color: var(--blockquote-border) !important;
+}
+
+// Code blocks
+.markdown-preview-view pre { background-color: var(--pre-code) !important; }
+.markdown-preview-view code { color: var(--code-block) !important; }
+.cm-s-obsidian span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-indented-code) {
+  color: var(--inline-code) !important;
+  background-color: var(--pre-code) !important;
+}
+
+// Horizontal rule
+.markdown-preview-view hr { background-color: var(--hr-color) !important; }
+
+// Tables
+thead { border-bottom-color: var(--divider-color) !important; }
+.markdown-preview-view th { background-color: var(--background-secondary) !important; }
+
+// Focus states
+:focus-visible {
+  outline-color: var(--interactive-accent) !important;
+  outline-width: 2px;
+  outline-offset: 2px;
+}
+
+// Search highlights
+.search .search-layout .highlight,
+.search .search-preview>.preview-container .highlight {
+  background: color-mix(in srgb, var(--tertiary) 60%, transparent) !important;
+}
+
+// Graph view
+.graph-view.color-line { color: var(--interactive-accent) !important; }
+.graph-view.color-fill-highlight,
+.graph-view.color-line-highlight,
+.graph-view.color-circle { color: var(--interactive-hover) !important; }
+
+// Popover
+.popover { border-color: var(--divider-color) !important; }
+
+// Scrollbar (Webkit)
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--background-primary); }
+::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--interactive-accent); }
+
+// Selection
+::selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }
+::-moz-selection { background-color: var(--text-selection) !important; color: var(--background-primary) !important; }
+
+// File Explorer (nav) - ensure readable text
+.explorer-content .nav-file-title,
+.explorer-content .nav-folder-title-content,
+.explorer-content a.nav-file-title {
+  color: var(--nav-item-color) !important;
+}
+.explorer-content a.nav-file-title:hover,
+.explorer-content a.nav-file-title.active {
+  color: var(--nav-item-color-hover) !important;
+}
+
+// ========================================
+// BIBLE CALLOUT FIXES
+// ========================================
+// Bible callout - make title match icon color (purple #ab58fd)
+.callout[data-callout="bible"] {
+  --color: #ab58fd;
+  --bg: #ab58fd1a;
+  --border: #ab58fd;
+  --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M448 336v-288C448 21.49 426.5 0 400 0H96C42.98 0 0 42.98 0 96v320c0 53.02 42.98 96 96 96h320c17.67 0 32-14.33 32-31.1c0-11.72-6.607-21.52-16-27.1v-81.36C441.8 362.8 448 350.2 448 336zM144 144c0-8.875 7.125-15.1 16-15.1L208 128V80c0-8.875 7.125-15.1 16-15.1l32 .0009c8.875 0 16 7.12 16 15.1V128L320 128c8.875 0 16 7.121 16 15.1v32c0 8.875-7.125 16-16 16L272 192v112c0 8.875-7.125 16-16 16l-32-.0002c-8.875 0-16-7.127-16-16V192L160 192c-8.875 0-16-7.127-16-16V144zM384 448H96c-17.67 0-32-14.33-32-32c0-17.67 14.33-32 32-32h288V448z'/%3E%3C/svg%3E");
+}
+
+// Force the callout title AND icon to use the callout's --color (purple #ab58fd)
+// The icon uses mask-image, so we set 'color' (which becomes the mask fill), NOT background-color
+.callout[data-callout="bible"] .callout-title-inner,
+.callout[data-callout="bible"] .callout-title-inner > p,
+.callout[data-callout="bible"] .callout-title-inner > a,
+.callout[data-callout="bible"] .callout-icon {
+  color: var(--color) !important;
+}
+
+// Extra specificity: target the external link directly with explicit purple
+// The link has classes: external external-link
+.callout[data-callout="bible"] .callout-title-inner a.external.external-link,
+.callout[data-callout="bible"] .callout-title-inner > a.external-link,
+.callout[data-callout="bible"] .callout-title-inner > a {
+  color: #ab58fd !important;
+}
+
+// Maximum specificity: override resource-style theme CSS
+// Target link, all children, SVG, and pseudo-elements
+.callout[data-callout="bible"] .callout-title-inner a,
+.callout[data-callout="bible"] .callout-title-inner a *,
+.callout[data-callout="bible"] .callout-title-inner a svg,
+.callout[data-callout="bible"] .callout-title-inner a svg *,
+.callout[data-callout="bible"] .callout-title-inner a::before,
+.callout[data-callout="bible"] .callout-title-inner a::after {
+  color: #ab58fd !important;
+  fill: #ab58fd !important;
+}
+
+// Nuclear option: target by bible.com href (unique to these callouts)
+.callout[data-callout="bible"] .callout-title-inner a[href*="bible.com"],
+.callout[data-callout="bible"] .callout-title-inner a[href*="bible.com"] *,
+.callout[data-callout="bible"] .callout-title-inner a[href*="bible.com"] svg,
+.callout[data-callout="bible"] .callout-title-inner a[href*="bible.com"] svg * {
+  color: #ab58fd !important;
+  fill: #ab58fd !important;
+}
+
+// Ultra-nuclear: force the callout-title-inner itself to be purple
+// This makes all text content inside (including direct text nodes in links) inherit purple
+.callout[data-callout="bible"] .callout-title-inner {
+  color: #ab58fd !important;
+}
+
+// SMART FIX: Override --text-accent locally on bible callout
+// The global rule 'a { color: var(--text-accent) !important }' uses this variable
+// By setting it here, ALL links inside bible callout get our purple
+.callout[data-callout="bible"] {
+  --text-accent: #ab58fd !important;
+  --text-accent-hover: #ab58fd !important;
+  --link-color: #ab58fd !important;
+  --link-color-hover: #ab58fd !important;
+  --secondary: #ab58fd !important;
+  --color: #ab58fd;
+  --bg: #ab58fd1a;
+  --border: #ab58fd;
+}
+
+// ========================================
+// HIDE INVISIBLE BACKLINKS (Quartz fix)
+// Multiple selector patterns for different HTML structures
+// ========================================
+
+/* Pattern 1: Blog post - link in <li> directly followed by Bible callout */
+.el-ul li > a.internal-link:has(+ .callout.bible) {
+  display: none !important;
+}
+
+/* Pattern 1b: Without :has() fallback - adjacent sibling */
+.el-ul li > a.internal-link + .callout.bible {
+  /* This doesn't hide the link, but ensures we have the right structure */
+}
+
+/* Pattern 2: Bible study notebook - .el-p paragraph with link followed by .el-ul list */
+.el-p > p > a.internal-link:has(+ .el-ul) {
+  display: none !important;
+}
+
+/* Pattern 2b: Direct sibling selector for older browser support */
+.el-p > p > a.internal-link + .el-ul {
+  /* structure indicator */
+}
+
+/* Pattern 3: Link in <li> followed by any list */
+.el-ul li > a.internal-link:has(+ ul) {
+  display: none !important;
+}
+
+/* Pattern 4: More general - any standalone link paragraph that's the only child */
+.el-p > p:only-child > a.internal-link:only-child {
+  display: none !important;
+}
+
+/* Pattern 5: Target links that have empty text content (rendered as note name) */
+/* These are the [[note|]] links that Quartz renders with the note name as text */
+.internal-link[data-slug]:empty,
+.internal-link:not([href*="/"]):not([class*="tag"]) {
+  /* Additional fallback */
+}
+
+// ========================================
 // put your custom CSS here!
+// ========================================
 
 .preview-youversion {
 	display: "block";
@@ -42,17 +351,6 @@
 .setting-item-control select.dropdown.book-settings-dropdown {
 	width: 100%;
 }
-
-.callout[data-callout="bible"] .callout-icon {
-  color: #ab58fd;
-}   
-
-.callout[data-callout="bible"] {
-  --color: #ab58fd;
-  --bg: #ab58fd1a;
-  --border: #ab58fd;
-  --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M448 336v-288C448 21.49 426.5 0 400 0H96C42.98 0 0 42.98 0 96v320c0 53.02 42.98 96 96 96h320c17.67 0 32-14.33 32-31.1c0-11.72-6.607-21.52-16-27.1v-81.36C441.8 362.8 448 350.2 448 336zM144 144c0-8.875 7.125-15.1 16-15.1L208 128V80c0-8.875 7.125-15.1 16-15.1l32 .0009c8.875 0 16 7.12 16 15.1V128L320 128c8.875 0 16 7.121 16 15.1v32c0 8.875-7.125 16-16 16L272 192v112c0 8.875-7.125 16-16 16l-32-.0002c-8.875 0-16-7.127-16-16V192L160 192c-8.875 0-16-7.127-16-16V144zM384 448H96c-17.67 0-32-14.33-32-32c0-17.67 14.33-32 32-32h288V448z'/%3E%3C/svg%3E");
-}   
 
 // Make the right sidebar scrollable so backlinks (and graph/TOC)
 // stay visible at higher browser zoom levels.

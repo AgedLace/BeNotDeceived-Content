@@ -2,6 +2,7 @@
 title: G646-apostasia
 tags:
   - Greek/G646-apostasia
+publish: true
 ---
 ## Lexical Summary
 

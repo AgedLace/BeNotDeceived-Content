@@ -1,4 +1,5 @@
 ---
+title: Matthew 24 - Part 2
 tags:
   - BSB/NT/Matthew_24
   - Prophecy/Matthew_24/Part_2/Jesus_Return
