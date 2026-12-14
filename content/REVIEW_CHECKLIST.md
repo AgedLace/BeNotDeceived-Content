@@ -14,18 +14,21 @@ publish: false
 
 ## Links & Formatting
 - [ ] **Wikilinks use pretty format**: `[[Book Chapter:Verse]]` not `[[Book_ChaptervVerse]]`
+- [ ] Do Not Bold Headings
 - [ ] Bible callouts use `>[!Bible] [Reference BSB](url)` format
 - [ ] No leading spaces before wikilinks/callouts
 - [ ] No extra blank line between wikilink and callout
 
 ## Tag Conventions
-| Category | Pattern | Examples |
-|----------|---------|----------|
-| BSB Notes | `BSB/NT/` or `BSB/OT/` | `BSB/NT/Matthew_24v13` |
-| Topics | `Topics/Subject` | `Topics/False_Prophets` |
+- [ ] Make sure to use hyphens instead of dashes (except Word Studies)
+
+| Category        | Pattern                    | Examples                             |
+| --------------- | -------------------------- | ------------------------------------ |
+| BSB Notes       | `BSB/NT/` or `BSB/OT/`     | `BSB/NT/Matthew_24v13`               |
+| Topics          | `Topics/Subject`           | `Topics/False_Prophets`              |
 | False Doctrines | `False_Doctrines/Name/Ref` | `False_Doctrines/OSAS/Matthew_24v13` |
-| Word Studies | `Greek/G####-term` | `Greek/G5278-hupomenó` |
-| Todo | `Todo/Category` | `Todo/Word_Studies` |
+| Word Studies    | `Greek/G####-term`         | `Greek/G5278-hupomenó`               |
+| Todo            | `Todo/Category`            | `Todo/Word_Studies`                  |
 
 ## Content Quality
 - [ ] Spelling/grammar check
