@@ -10,21 +10,21 @@ publish: true
 
 The primary purpose of [Be Not Deceived](https://benotdeceived.org/) is to help believers to fulfill Jesus' commands in Matthew 24:4-5, Luke 21:8, and Mark 13:5-6 _**"to see to it that no one deceives"**_ them.
 
-[[Matthew 24:4-5|]]
+[[Matthew 24v4-5|]]
 >[!Bible] [Matthew 24:4-5 BSB](https://www.bible.com/bible/3034/MAT.24.4-5)
 >Jesus answered, “See to it that no one deceives you\. For many will come in My name, claiming, ‘I am the Christ,’ and will deceive many\.
 
-[[Luke 21:8|]]
+[[Luke 21v8|]]
 >[!Bible] [ Luke 21:8 BSB](https://www.bible.com/bible/3034/LUK.21.8)
 >Jesus answered, “See to it that you are not deceived\. For many will come in My name, claiming, ‘I am He,’ and, ‘The time is near\.’ Do not follow them\.
 
-[[Mark 13:5-6|]]
+[[Mark 13v5-6|]]
 >[!Bible] [Mark 13:5-6 BSB](https://www.bible.com/bible/3034/MRK.13.5-6)
 >Jesus began by telling them, “See to it that no one deceives you\. Many will come in My name, claiming, ‘I am He,’ and will deceive many\.
 
 One of the main reasons this is so important is Jesus said the end time deception would be so great that, if possible, it would even deceive the elect.
 
-[[Matthew 24:23-24]]
+[[Matthew 24v23-24|Matthew 24:23-24]]
 >[!Bible] [Matthew 24:23-24 BSB](https://www.bible.com/bible/3034/MAT.24.23-24)
 >At that time, if anyone says to you, ‘Look, here is the Christ\!’ or ‘There He is\!’ do not believe it\. For false Christs and false prophets will appear and perform great signs and wonders to deceive even the elect, if that were possible\.
 
@@ -36,7 +36,7 @@ Only when believers are grounded in the Word will they not be deceived by the fa
 
 ### We Are Commanded To Build Ourselves Up
 
-[[Jude 1:20-21|]]
+[[Jude 1v20-21|]]
 >[!Bible] [Jude 1:20-21 BSB](https://www.bible.com/bible/3034/JUD.1.20-21)
 >But you, beloved, by building yourselves up in your most holy faith and praying in the Holy Spirit, keep yourselves in the love of God as you await the mercy of our Lord Jesus Christ to bring you eternal life\.
 
@@ -44,7 +44,7 @@ Also, take note of **Ephesians 4:16** below, that Believers are to '**grow and b
 
 ### Ministers Are Given To Equip, Grow, And Build Up The Body
 
-[[Ephesians 4:11-16|]]
+[[Ephesians 4v11-16|]]
 >[!Bible] [Ephesians 4:11-16 BSB](https://www.bible.com/bible/3034/EPH.4.11-16)
 >And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ\.
 >
@@ -56,7 +56,7 @@ Two of the main responsibilities of ministers of the Gospel is to grow and build
 
 ### The Holy Spirit Is Our Teacher
 
-[[John 14:26|]]
+[[John 14v26|]]
 >[!Bible] [John 14:26 BSB](https://www.bible.com/bible/3034/JHN.14.26)
 >But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all things and will remind you of everything I have told you\.
 
@@ -64,7 +64,7 @@ All we need to do before reading the Holy Scriptures is ask the Holy Spirit to g
 
 ### The Word Is God-breathed
 
-[[2 Timothy 2:16-17|]]
+[[2 Timothy 2v16-17|]]
 >[!Bible] [2 Timothy 2:16-17 BSB](https://www.bible.com/bible/3034/2TI.2.16-17)
 >But avoid irreverent, empty chatter, which will only lead to more ungodliness, and the talk of such men will spread like gangrene\. Among them are Hymenaeus and Philetus
 
@@ -72,7 +72,7 @@ The Holy Scriptures are able to keep us from being deceived if we diligently app
 
 ### God's Word Makes Wise
 
-[[2 Timothy 3:15|]]
+[[2 Timothy 3v15|]]
 >[!Bible] [2 Timothy 3:15 BSB](https://www.bible.com/bible/3034/2TI.3.15)
 >From infancy you have known the Holy Scriptures, which are able to make you wise for salvation through faith in Christ Jesus\.
 >
@@ -80,7 +80,7 @@ If we are consistently, and prayerfully, reading and studying the Word of God, i
 
 ### God's Word Builds Up
 
-[[Acts 20:32|]]
+[[Acts 20v32|]]
 >[!Bible] [Acts 20:32 BSB](https://www.bible.com/bible/3034/ACT.20.32)
 >And now I commit you to God and to the word of His grace, which can build you up and give you an inheritance among all who are sanctified\.
 

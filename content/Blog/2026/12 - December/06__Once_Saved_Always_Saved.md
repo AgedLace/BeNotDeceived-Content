@@ -13,7 +13,7 @@ publish: true
 ### Teachings of Jesus
 
 - **Only Those Who Persevere To The End Will Be Saved**
-[[Matthew 24:13|]]
+[[Matthew 24v13|]]
 >[!Bible] [Matthew 24:13 BSB](https://www.bible.com/bible/3034/MAT.24.13)
 >But the one who perseveres to the end will be saved\.
 
@@ -26,7 +26,7 @@ This directly opposes those who teach that once we are saved, we are always save
 
 - **Be Careful Not To Fall**
 
-[[1 Corinthians 10:12|]]
+[[1 Corinthians 10v12|]]
 >[!Bible] [1 Corinthians 10:12 BSB](https://www.bible.com/bible/3034/1CO.10.12)
 >So the one who thinks he is standing firm should be careful not to fall.
 
@@ -37,7 +37,7 @@ Paul never would have needed to give this warning if it were not possible for a 
 
 - **The Rebellion aka The Falling Away**
 
-[[2 Thessalonians 2:3|]]
+[[2 Thessalonians 2v3|]]
 >[!Bible] [2 Thessalonians 2:3 BSB](https://www.bible.com/bible/3034/2TH.2.3)
 >Let no one deceive you in any way, for it will not come until the rebellion occurs and the man of lawlessness — the son of destruction — is revealed\.
 
