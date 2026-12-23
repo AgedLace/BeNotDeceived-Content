@@ -11,4 +11,5 @@ publish: true
 [[G2476-histémi|]] 
 - [[G2476-histémi]] - standing firm
 
+[[G4098-piptó|]]
 - [[G4098-piptó]] - to fall
