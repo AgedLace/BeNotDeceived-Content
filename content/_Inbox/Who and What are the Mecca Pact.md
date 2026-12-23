@@ -11,10 +11,10 @@ Created in 8/2026 ???
 
 #ToDo/Research/Mahdi-vs-False-Christ
 
-#ToD/Research/Prince-of-the-Covenant
+#ToDo/Research/Prince-of-the-Covenant
 
 #ToDo/Research/Nimrod
-#ToDo/Resarch/Assyria
+#ToDo/Research/Assyria
 #ToDo/Research/The-Assyrian
 
 #ToDo/Research/King-of-North-vs-King-of-South
